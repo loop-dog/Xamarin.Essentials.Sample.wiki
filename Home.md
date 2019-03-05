@@ -4,16 +4,19 @@ Sorry Japanese only!!
 
 
 下記のURLにあるXamarin.Essentialsのサンプルを起こしました。
+
 （ほとんど、コピペですが。）
+
 https://docs.microsoft.com/ja-jp/xamarin/essentials/
 
-device
 
-UWP    :Windows10(マウスコンピューター)
-Android:Sharp AQUOS R2
-iOS    :iPhone 7 plus
+## 1. device
+
+* UWP    :Windows10(マウスコンピューター)
+* Android:Sharp AQUOS R2
+* iOS    :iPhone 7 plus
 
 
-●本人のつぶやき
+## 2. 本人のつぶやき
 
 QRコード読み取りがあればいいなぁ。
